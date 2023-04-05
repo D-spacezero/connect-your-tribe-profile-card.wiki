@@ -1,4 +1,4 @@
-# De opdracht
+## De opdracht
 
 Tijdens dit project gaan we even terug in de tijd. We pakken ons allereerste project erbij. Namelijk het maken van een persoonlijk visite kaart. Met html en css.
 
@@ -6,7 +6,7 @@ Echter gaan we deze kwa functionaliteit in een nieuw jasje steken. Namelijk door
 
 
 
-# Analyseren
+## Analyseren
 
 De data die ik moest gebruiken was op aan te maken en aan te passen via https://whois.fdnd.nl/admin
 
