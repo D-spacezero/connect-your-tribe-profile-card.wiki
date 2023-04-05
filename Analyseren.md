@@ -8,7 +8,7 @@ Echter gaan we deze kwa functionaliteit in een nieuw jasje steken. Namelijk door
 
 ## Analyseren
 
-De data die ik moest gebruiken was op aan te maken en aan te passen via https://whois.fdnd.nl/admin
+De data die ik moest gebruiken was op aan te maken en aan te passen via: https://whois.fdnd.nl/admin
 
 Hierin kon je na het invullen van je studenten "id" eigen gegevens aanmaken. Deze werden op hun beurt in de database als .json gecreëerd.
 
