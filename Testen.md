@@ -1,0 +1,1 @@
+Doormiddel van werken op een live server die naar elke veranderd refreshed word kan ik elke verandering zien. Klas genoten heb ik op hun beurt laten kijken. Alles functioneert naar behoren en op aanzicht van design is niks veranderd dus geen aanmerkingen
